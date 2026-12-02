@@ -1,0 +1,17 @@
+{
+  "name": "DAXX",
+  "symbol": "DAXX",
+  "description": "DAXX is a community-driven digital asset project built on the Solana blockchain, focused on innovation, transparency, and long-term ecosystem development.",
+  "image": "https://raw.githubusercontent.com/rouissifirass0-eng/-daxx-assets/refs/heads/main/file_00000000e484824688c33a4c532e5d9b.png",
+  "external_url": "https://github.com/rouissifirass0-eng/-daxx-assets",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/rouissifirass0-eng/-daxx-assets/refs/heads/main/file_00000000e484824688c33a4c532e5d9b.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
